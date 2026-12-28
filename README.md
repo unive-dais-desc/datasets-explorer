@@ -180,7 +180,7 @@ Developed at DESC – Data-centric Environmental Studies Centre, DAIS, Universit
 
 ## How to cite
 
-Roman, M., Vascon S., (2026). *Datasets Explorer* (version 1.0.0) [Computer software]. Università Ca' Foscari Venezia.
+Roman, M., Vascon S., (2026). *Datasets Explorer* (version 1.0.0) [Computer software]. University Ca' Foscari of Venice.
 
 ## Licence
 
