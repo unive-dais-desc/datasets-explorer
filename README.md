@@ -171,16 +171,24 @@ Every request accepts `\&callback=name` for JSONP. A record looks like this:
 
 The page sets no cookies and uses no analytics. The browser stores only the chosen interface language and the cached copy of the public catalogue (`localStorage`). The only external resource loaded is Google Fonts (Barlow, Spectral, IBM Plex Mono).
 
+## Authors
+
+- Marco Roman (https://orcid.org/0000-0003-1289-8236) – concept, software, data curation
+- Sebastiano Vascon (https://orcid.org/0000-0002-7855-1641) – concept
+
+Developed at DESC – Data-centric Environmental Studies Centre, DAIS, Università Ca' Foscari Venezia.
+
+## How to cite
+
+Roman, M., Vascon S., (2026). *Datasets Explorer* (version 1.0.0) [Computer software]. Università Ca' Foscari Venezia.
+
 ## Licence
 
-© 2026 DAIS – Ca’ Foscari University of Venice
+Copyright © 2026 Università Ca' Foscari Venezia
 
-This project is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). See the `LICENSE` file for the full legal text.
+This software is free software, released under the GNU Affero General Public License, version 3 or (at your option) any later version (`AGPL-3.0-or-later`). It comes without any warranty. See the `LICENSE` file for the full text.
 
 The following are not covered by this licence:
 
-* the DESC and Ca’ Foscari logos;
-* the datasets listed in the catalogue, together with their titles and abstracts, which remain under the licences set by their authors in the respective repositories.
-
-[!\[CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-
+- the DESC and Ca' Foscari logos;
+- the datasets listed in the catalogue, with their titles and abstracts, which remain under the licences set by their authors.
